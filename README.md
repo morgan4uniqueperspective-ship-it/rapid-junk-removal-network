@@ -1,2 +1,7 @@
-# rapid-junk-removal-network
-Rapid Junk Removal Network - Main site + city clones with unique premium local expert positioning
+# Rapid Junk Removal Network
+
+Private referral network for independent junk removal operators.
+
+## Sites
+- Main: https://morgan4uniqueperspective-ship-it.github.io/rapid-junk-removal-network/
+- City clones in /cities/
